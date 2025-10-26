@@ -86,7 +86,7 @@ const BookCard = ({ book, onEdit, onDelete }) => {
           </button>
           <button 
             className="btn btn-delete"
-            onClick={() => onDelete(book._id)}
+            onClick={() => onDelete(book.id)}
           >
             <FaTrash style={{ marginRight: '5px' }} />
             Delete

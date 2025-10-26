@@ -54,7 +54,7 @@ function App() {
     if (window.confirm('Are you sure you want to delete this book?')) {
       try {
         await axios.delete(`/api/books/${bookId}`);
-        setBooks(books.filter(book => book._id !== bookId));
+        setBooks(books.filter(book => book.id !== bookId));
       } catch (error) {
         console.error('Error deleting book:', error);
         alert('Error deleting book. Please try again.');
